@@ -5,6 +5,7 @@ dist-tsc/
 # May contain real API tokens/secrets once a user fills in the env values.
 .1qlik/1qlik_mcp.json
 .env*
+mcp.json
 
 .vscode/mcp.json
 
