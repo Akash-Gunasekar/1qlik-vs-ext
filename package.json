@@ -1,0 +1,141 @@
+{
+  "name": "1qlik",
+  "displayName": "Valtech Retail Connected Intelligence",
+  "description": "AI-native intelligence platform covering the full SDLC and STLC — from planning and development to testing, release, and operations.",
+  "version": "0.1.0",
+  "publisher": "akash-gunasekar-valtech",
+  "author": {
+    "name": "Akash Gunasekar",
+    "email": "akash.gunasekar@valtech.com",
+    "url": "https://www.valtech.com"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anup-sahoo_valtech/1qlik-dev-ext"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./dist/extension.js",
+  "activationEvents": ["onStartupFinished"],
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "1qlik",
+          "title": "1qlik",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "1qlik": [
+        {
+          "type": "webview",
+          "id": "1qlik.mainView",
+          "name": "1qlik"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "1qlik.openSettings",
+        "title": "1qlik: Open Settings"
+      },
+      {
+        "command": "1qlik.setApiKey",
+        "title": "1qlik: Set API Key"
+      }
+    ],
+    "configuration": {
+      "title": "1qlik",
+      "properties": {
+        "1qlik.provider": {
+          "type": "string",
+          "default": "anthropic",
+          "description": "LLM provider id used by 1qlik, derived from the selected model's catalog entry (e.g. \"anthropic\", \"openai\", \"google\")."
+        },
+        "1qlik.model": {
+          "type": "string",
+          "default": "anthropic/claude-sonnet-4.5",
+          "description": "Model id for the selected provider, chosen from the model catalog (Settings > Model)."
+        },
+        "1qlik.autoApprove.enableAutoApprove": {
+          "type": "boolean",
+          "default": true,
+          "description": "Master switch for auto-approving agent actions."
+        },
+        "1qlik.autoApprove.readProjectFiles": {
+          "type": "boolean",
+          "default": true,
+          "description": "Auto-approve reading files within the project."
+        },
+        "1qlik.autoApprove.readAllFiles": {
+          "type": "boolean",
+          "default": false,
+          "description": "Auto-approve reading any file on disk."
+        },
+        "1qlik.autoApprove.editProjectFiles": {
+          "type": "boolean",
+          "default": false,
+          "description": "Auto-approve editing files within the project."
+        },
+        "1qlik.autoApprove.editAllFiles": {
+          "type": "boolean",
+          "default": false,
+          "description": "Auto-approve editing any file on disk."
+        },
+        "1qlik.autoApprove.executeSafeCommands": {
+          "type": "boolean",
+          "default": true,
+          "description": "Auto-approve execution of commands considered safe."
+        },
+        "1qlik.autoApprove.executeAllCommands": {
+          "type": "boolean",
+          "default": false,
+          "description": "Auto-approve execution of any command."
+        },
+        "1qlik.autoApprove.useBrowser": {
+          "type": "boolean",
+          "default": false,
+          "description": "Auto-approve browser automation actions."
+        },
+        "1qlik.autoApprove.useMcpServers": {
+          "type": "boolean",
+          "default": false,
+          "description": "Auto-approve calls to connected MCP servers."
+        },
+        "1qlik.autoApprove.enableNotifications": {
+          "type": "boolean",
+          "default": false,
+          "description": "Show a notification when an action is auto-approved."
+        },
+        "1qlik.autoApprove.maxRequests": {
+          "type": "number",
+          "default": 20,
+          "description": "Maximum number of auto-approved requests before asking again."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "node esbuild.js && tsc --noEmit -p ./ && tsc --noEmit -p ./src/webview-ui",
+    "watch": "node esbuild.js --watch",
+    "vscode:prepublish": "node esbuild.js --production",
+    "fetch-models": "node scripts/fetch-openrouter-models.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.5.0"
+  },
+  "dependencies": {
+    "preact": "^10.24.0"
+  }
+}

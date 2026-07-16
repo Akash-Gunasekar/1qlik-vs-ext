@@ -1,0 +1,552 @@
+[
+  {
+    "id": "anthropic/claude-haiku-4.5",
+    "provider": "anthropic",
+    "name": "Anthropic: Claude Haiku 4.5",
+    "contextLength": 200000,
+    "promptPrice": "0.000001",
+    "completionPrice": "0.000005",
+    "supportsTools": true,
+    "modality": "text+image+file->text"
+  },
+  {
+    "id": "anthropic/claude-opus-4.5",
+    "provider": "anthropic",
+    "name": "Anthropic: Claude Opus 4.5",
+    "contextLength": 200000,
+    "promptPrice": "0.000005",
+    "completionPrice": "0.000025",
+    "supportsTools": true,
+    "modality": "text+image+file->text"
+  },
+  {
+    "id": "anthropic/claude-opus-4.6",
+    "provider": "anthropic",
+    "name": "Anthropic: Claude Opus 4.6",
+    "contextLength": 1000000,
+    "promptPrice": "0.000005",
+    "completionPrice": "0.000025",
+    "supportsTools": true,
+    "modality": "text+image+file->text"
+  },
+  {
+    "id": "anthropic/claude-opus-4.7",
+    "provider": "anthropic",
+    "name": "Anthropic: Claude Opus 4.7",
+    "contextLength": 1000000,
+    "promptPrice": "0.000005",
+    "completionPrice": "0.000025",
+    "supportsTools": true,
+    "modality": "text+image+file->text"
+  },
+  {
+    "id": "anthropic/claude-opus-4.8",
+    "provider": "anthropic",
+    "name": "Anthropic: Claude Opus 4.8",
+    "contextLength": 1000000,
+    "promptPrice": "0.000005",
+    "completionPrice": "0.000025",
+    "supportsTools": true,
+    "modality": "text+image+file->text"
+  },
+  {
+    "id": "anthropic/claude-sonnet-4.5",
+    "provider": "anthropic",
+    "name": "Anthropic: Claude Sonnet 4.5",
+    "contextLength": 1000000,
+    "promptPrice": "0.000003",
+    "completionPrice": "0.000015",
+    "supportsTools": true,
+    "modality": "text+image+file->text"
+  },
+  {
+    "id": "anthropic/claude-sonnet-4.6",
+    "provider": "anthropic",
+    "name": "Anthropic: Claude Sonnet 4.6",
+    "contextLength": 1000000,
+    "promptPrice": "0.000003",
+    "completionPrice": "0.000015",
+    "supportsTools": true,
+    "modality": "text+image+file->text"
+  },
+  {
+    "id": "anthropic/claude-sonnet-5",
+    "provider": "anthropic",
+    "name": "Anthropic: Claude Sonnet 5",
+    "contextLength": 1000000,
+    "promptPrice": "0.000002",
+    "completionPrice": "0.00001",
+    "supportsTools": true,
+    "modality": "text+image+file->text"
+  },
+  {
+    "id": "google/gemini-2.5-pro",
+    "provider": "google",
+    "name": "Google: Gemini 2.5 Pro",
+    "contextLength": 1048576,
+    "promptPrice": "0.00000125",
+    "completionPrice": "0.00001",
+    "supportsTools": true,
+    "modality": "text+image+file+audio+video->text"
+  },
+  {
+    "id": "google/gemini-3-flash-preview",
+    "provider": "google",
+    "name": "Google: Gemini 3 Flash Preview",
+    "contextLength": 1048576,
+    "promptPrice": "0.0000005",
+    "completionPrice": "0.000003",
+    "supportsTools": true,
+    "modality": "text+image+file+audio+video->text"
+  },
+  {
+    "id": "google/gemini-3.1-pro-preview",
+    "provider": "google",
+    "name": "Google: Gemini 3.1 Pro Preview",
+    "contextLength": 1048576,
+    "promptPrice": "0.000002",
+    "completionPrice": "0.000012",
+    "supportsTools": true,
+    "modality": "text+image+file+audio+video->text"
+  },
+  {
+    "id": "google/gemini-3.5-flash",
+    "provider": "google",
+    "name": "Google: Gemini 3.5 Flash",
+    "contextLength": 1048576,
+    "promptPrice": "0.0000015",
+    "completionPrice": "0.000009",
+    "supportsTools": true,
+    "modality": "text+image+file+audio+video->text"
+  },
+  {
+    "id": "openai/gpt-5-mini",
+    "provider": "openai",
+    "name": "OpenAI: GPT-5 Mini",
+    "contextLength": 400000,
+    "promptPrice": "0.00000025",
+    "completionPrice": "0.000002",
+    "supportsTools": true,
+    "modality": "text+image+file->text"
+  },
+  {
+    "id": "openai/gpt-5.3-codex",
+    "provider": "openai",
+    "name": "OpenAI: GPT-5.3-Codex",
+    "contextLength": 400000,
+    "promptPrice": "0.00000175",
+    "completionPrice": "0.000014",
+    "supportsTools": true,
+    "modality": "text+image+file->text"
+  },
+  {
+    "id": "openai/gpt-5.4",
+    "provider": "openai",
+    "name": "OpenAI: GPT-5.4",
+    "contextLength": 1050000,
+    "promptPrice": "0.0000025",
+    "completionPrice": "0.000015",
+    "supportsTools": true,
+    "modality": "text+image+file->text"
+  },
+  {
+    "id": "openai/gpt-5.4-mini",
+    "provider": "openai",
+    "name": "OpenAI: GPT-5.4 Mini",
+    "contextLength": 400000,
+    "promptPrice": "0.00000075",
+    "completionPrice": "0.0000045",
+    "supportsTools": true,
+    "modality": "text+image+file->text"
+  },
+  {
+    "id": "openai/gpt-5.5",
+    "provider": "openai",
+    "name": "OpenAI: GPT-5.5",
+    "contextLength": 1050000,
+    "promptPrice": "0.000005",
+    "completionPrice": "0.00003",
+    "supportsTools": true,
+    "modality": "text+image+file->text"
+  },
+  {
+    "id": "ollama/llama3.2",
+    "provider": "ollama",
+    "name": "Ollama: Llama 3.2 3B (local)",
+    "contextLength": 128000,
+    "promptPrice": "0",
+    "completionPrice": "0",
+    "supportsTools": true,
+    "modality": "text->text"
+  },
+  {
+    "id": "ollama/llama3.1",
+    "provider": "ollama",
+    "name": "Ollama: Llama 3.1 8B (local)",
+    "contextLength": 128000,
+    "promptPrice": "0",
+    "completionPrice": "0",
+    "supportsTools": true,
+    "modality": "text->text"
+  },
+  {
+    "id": "ollama/mistral",
+    "provider": "ollama",
+    "name": "Ollama: Mistral 7B (local)",
+    "contextLength": 32768,
+    "promptPrice": "0",
+    "completionPrice": "0",
+    "supportsTools": false,
+    "modality": "text->text"
+  },
+  {
+    "id": "ollama/qwen2.5-coder",
+    "provider": "ollama",
+    "name": "Ollama: Qwen 2.5 Coder (local)",
+    "contextLength": 32768,
+    "promptPrice": "0",
+    "completionPrice": "0",
+    "supportsTools": true,
+    "modality": "text->text"
+  },
+  {
+    "id": "ollama/deepseek-r1",
+    "provider": "ollama",
+    "name": "Ollama: DeepSeek R1 (local)",
+    "contextLength": 131072,
+    "promptPrice": "0",
+    "completionPrice": "0",
+    "supportsTools": false,
+    "modality": "text->text"
+  },
+  {
+    "id": "ollama/gemma3",
+    "provider": "ollama",
+    "name": "Ollama: Gemma 3 (local)",
+    "contextLength": 131072,
+    "promptPrice": "0",
+    "completionPrice": "0",
+    "supportsTools": true,
+    "modality": "text->text"
+  },
+  {
+    "id": "ollama/phi4",
+    "provider": "ollama",
+    "name": "Ollama: Phi-4 (local)",
+    "contextLength": 16384,
+    "promptPrice": "0",
+    "completionPrice": "0",
+    "supportsTools": true,
+    "modality": "text->text"
+  },
+  {
+    "id": "ollama/codellama",
+    "provider": "ollama",
+    "name": "Ollama: Code Llama (local)",
+    "contextLength": 16384,
+    "promptPrice": "0",
+    "completionPrice": "0",
+    "supportsTools": false,
+    "modality": "text->text"
+  },
+  {
+    "id": "azure/gpt-4o",
+    "provider": "azure",
+    "name": "Azure: GPT-4o",
+    "contextLength": 128000,
+    "promptPrice": "0.0000025",
+    "completionPrice": "0.000010",
+    "supportsTools": true,
+    "modality": "text+image->text"
+  },
+  {
+    "id": "azure/gpt-4o-mini",
+    "provider": "azure",
+    "name": "Azure: GPT-4o mini",
+    "contextLength": 128000,
+    "promptPrice": "0.00000015",
+    "completionPrice": "0.0000006",
+    "supportsTools": true,
+    "modality": "text+image->text"
+  },
+  {
+    "id": "azure/gpt-4-turbo",
+    "provider": "azure",
+    "name": "Azure: GPT-4 Turbo",
+    "contextLength": 128000,
+    "promptPrice": "0.000010",
+    "completionPrice": "0.000030",
+    "supportsTools": true,
+    "modality": "text+image->text"
+  },
+  {
+    "id": "azure/gpt-35-turbo",
+    "provider": "azure",
+    "name": "Azure: GPT-3.5 Turbo",
+    "contextLength": 16384,
+    "promptPrice": "0.0000005",
+    "completionPrice": "0.0000015",
+    "supportsTools": true,
+    "modality": "text->text"
+  },
+  {
+    "id": "azure/o3-mini",
+    "provider": "azure",
+    "name": "Azure: o3-mini",
+    "contextLength": 128000,
+    "promptPrice": "0.0000011",
+    "completionPrice": "0.0000044",
+    "supportsTools": true,
+    "modality": "text->text"
+  },
+  {
+    "id": "vertexai/gemini-2.0-flash",
+    "provider": "vertexai",
+    "name": "Vertex AI: Gemini 2.0 Flash",
+    "contextLength": 1048576,
+    "promptPrice": "0.00000010",
+    "completionPrice": "0.00000040",
+    "supportsTools": true,
+    "modality": "text+image->text"
+  },
+  {
+    "id": "vertexai/gemini-2.0-flash-lite",
+    "provider": "vertexai",
+    "name": "Vertex AI: Gemini 2.0 Flash Lite",
+    "contextLength": 1048576,
+    "promptPrice": "0.000000075",
+    "completionPrice": "0.00000030",
+    "supportsTools": true,
+    "modality": "text+image->text"
+  },
+  {
+    "id": "vertexai/gemini-1.5-pro",
+    "provider": "vertexai",
+    "name": "Vertex AI: Gemini 1.5 Pro",
+    "contextLength": 2097152,
+    "promptPrice": "0.00000125",
+    "completionPrice": "0.000005",
+    "supportsTools": true,
+    "modality": "text+image->text"
+  },
+  {
+    "id": "vertexai/gemini-1.5-flash",
+    "provider": "vertexai",
+    "name": "Vertex AI: Gemini 1.5 Flash",
+    "contextLength": 1048576,
+    "promptPrice": "0.000000075",
+    "completionPrice": "0.0000003",
+    "supportsTools": true,
+    "modality": "text+image->text"
+  },
+  {
+    "id": "vertexai/claude-3-5-sonnet-v2@20241022",
+    "provider": "vertexai",
+    "name": "Vertex AI: Claude 3.5 Sonnet v2",
+    "contextLength": 200000,
+    "promptPrice": "0.000003",
+    "completionPrice": "0.000015",
+    "supportsTools": true,
+    "modality": "text+image->text"
+  },
+  {
+    "id": "bedrock/anthropic.claude-3-5-sonnet-20241022-v2:0",
+    "provider": "bedrock",
+    "name": "Bedrock: Claude 3.5 Sonnet v2",
+    "contextLength": 200000,
+    "promptPrice": "0.000003",
+    "completionPrice": "0.000015",
+    "supportsTools": true,
+    "modality": "text+image->text"
+  },
+  {
+    "id": "bedrock/anthropic.claude-3-5-haiku-20241022-v1:0",
+    "provider": "bedrock",
+    "name": "Bedrock: Claude 3.5 Haiku",
+    "contextLength": 200000,
+    "promptPrice": "0.000001",
+    "completionPrice": "0.000005",
+    "supportsTools": true,
+    "modality": "text->text"
+  },
+  {
+    "id": "bedrock/anthropic.claude-3-opus-20240229-v1:0",
+    "provider": "bedrock",
+    "name": "Bedrock: Claude 3 Opus",
+    "contextLength": 200000,
+    "promptPrice": "0.000015",
+    "completionPrice": "0.000075",
+    "supportsTools": true,
+    "modality": "text+image->text"
+  },
+  {
+    "id": "bedrock/amazon.nova-pro-v1:0",
+    "provider": "bedrock",
+    "name": "Bedrock: Amazon Nova Pro",
+    "contextLength": 300000,
+    "promptPrice": "0.0000008",
+    "completionPrice": "0.0000032",
+    "supportsTools": true,
+    "modality": "text+image->text"
+  },
+  {
+    "id": "bedrock/amazon.nova-lite-v1:0",
+    "provider": "bedrock",
+    "name": "Bedrock: Amazon Nova Lite",
+    "contextLength": 300000,
+    "promptPrice": "0.00000006",
+    "completionPrice": "0.00000024",
+    "supportsTools": true,
+    "modality": "text+image->text"
+  },
+  {
+    "id": "bedrock/amazon.nova-micro-v1:0",
+    "provider": "bedrock",
+    "name": "Bedrock: Amazon Nova Micro",
+    "contextLength": 128000,
+    "promptPrice": "0.000000035",
+    "completionPrice": "0.00000014",
+    "supportsTools": false,
+    "modality": "text->text"
+  },
+  {
+    "id": "bedrock/meta.llama3-70b-instruct-v1:0",
+    "provider": "bedrock",
+    "name": "Bedrock: Llama 3 70B Instruct",
+    "contextLength": 8192,
+    "promptPrice": "0.00000099",
+    "completionPrice": "0.00000099",
+    "supportsTools": false,
+    "modality": "text->text"
+  },
+  {
+    "id": "bedrock/mistral.mistral-large-2402-v1:0",
+    "provider": "bedrock",
+    "name": "Bedrock: Mistral Large",
+    "contextLength": 32768,
+    "promptPrice": "0.000004",
+    "completionPrice": "0.000012",
+    "supportsTools": true,
+    "modality": "text->text"
+  },
+  {
+    "id": "groq/llama-3.3-70b-versatile",
+    "provider": "groq",
+    "name": "Groq: Llama 3 3 70b Versatile",
+    "contextLength": 131072,
+    "promptPrice": "0",
+    "completionPrice": "0",
+    "supportsTools": true,
+    "modality": "text->text"
+  },
+  {
+    "id": "groq/meta-llama/llama-4-scout-17b-16e-instruct",
+    "provider": "groq",
+    "name": "Groq: Llama 4 Scout 17b 16e Instruct",
+    "contextLength": 131072,
+    "promptPrice": "0",
+    "completionPrice": "0",
+    "supportsTools": true,
+    "modality": "text->text"
+  },
+  {
+    "id": "openrouter/anthropic/claude-sonnet-4.5",
+    "provider": "openrouter",
+    "name": "OpenRouter: Claude Sonnet 4.5",
+    "contextLength": 200000,
+    "promptPrice": null,
+    "completionPrice": null,
+    "supportsTools": true,
+    "modality": "text+image+file->text"
+  },
+  {
+    "id": "openrouter/openai/gpt-4.1-mini",
+    "provider": "openrouter",
+    "name": "OpenRouter: GPT-4.1 Mini",
+    "contextLength": 1048576,
+    "promptPrice": null,
+    "completionPrice": null,
+    "supportsTools": true,
+    "modality": "text+image->text"
+  },
+  {
+    "id": "openrouter/google/gemini-2.5-flash",
+    "provider": "openrouter",
+    "name": "OpenRouter: Gemini 2.5 Flash",
+    "contextLength": 1048576,
+    "promptPrice": null,
+    "completionPrice": null,
+    "supportsTools": true,
+    "modality": "text+image+file+audio+video->text"
+  },
+  {
+    "id": "openrouter/deepseek/deepseek-chat",
+    "provider": "openrouter",
+    "name": "OpenRouter: DeepSeek Chat",
+    "contextLength": 131072,
+    "promptPrice": null,
+    "completionPrice": null,
+    "supportsTools": true,
+    "modality": "text->text"
+  },
+  {
+    "id": "openrouter/meta-llama/llama-3.3-70b-instruct",
+    "provider": "openrouter",
+    "name": "OpenRouter: Llama 3.3 70B Instruct",
+    "contextLength": 131072,
+    "promptPrice": null,
+    "completionPrice": null,
+    "supportsTools": true,
+    "modality": "text->text"
+  },
+  {
+    "id": "openrouter/meta-llama/llama-3.3-70b-instruct:free",
+    "provider": "openrouter",
+    "name": "OpenRouter Free: Llama 3.3 70B Instruct",
+    "contextLength": 131072,
+    "promptPrice": "0",
+    "completionPrice": "0",
+    "supportsTools": true,
+    "modality": "text->text"
+  },
+  {
+    "id": "openrouter/qwen/qwen3-coder:free",
+    "provider": "openrouter",
+    "name": "OpenRouter Free: Qwen3 Coder",
+    "contextLength": 1048576,
+    "promptPrice": "0",
+    "completionPrice": "0",
+    "supportsTools": true,
+    "modality": "text->text"
+  },
+  {
+    "id": "openrouter/google/gemma-4-31b-it:free",
+    "provider": "openrouter",
+    "name": "OpenRouter Free: Gemma 4 31B IT",
+    "contextLength": 262144,
+    "promptPrice": "0",
+    "completionPrice": "0",
+    "supportsTools": true,
+    "modality": "text+image->text"
+  },
+  {
+    "id": "openrouter/openai/gpt-oss-20b:free",
+    "provider": "openrouter",
+    "name": "OpenRouter Free: GPT-OSS 20B",
+    "contextLength": 131072,
+    "promptPrice": "0",
+    "completionPrice": "0",
+    "supportsTools": true,
+    "modality": "text->text"
+  },
+  {
+    "id": "openrouter/tencent/hy3:free",
+    "provider": "openrouter",
+    "name": "OpenRouter Free: Tencent Hunyuan 3",
+    "contextLength": null,
+    "promptPrice": "0",
+    "completionPrice": "0",
+    "supportsTools": true,
+    "modality": "text->text"
+  }
+]

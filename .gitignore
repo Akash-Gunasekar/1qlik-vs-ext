@@ -1,0 +1,21 @@
+node_modules/
+dist/
+dist-tsc/
+
+# May contain real API tokens/secrets once a user fills in the env values.
+.1qlik/1qlik_mcp.json
+.env*
+
+.vscode/mcp.json
+
+# Python virtual environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
